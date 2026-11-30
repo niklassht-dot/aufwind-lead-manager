@@ -7,6 +7,47 @@
 
 export const LEAD_BATCHES = [
   {
+    id: "2026-11-30-antworten",
+    leads: [
+      {
+        company: "Fahrschule Zierke",
+        contact: "Nicole Kuphal-Zierke",
+        phone: "",
+        website: "https://www.fahrschulezierke.de",
+        status: "Termin vereinbart",
+        notes: "Mail-Antwort 30.11.2026: „Dann gerne am 11.12.26 15:45 Uhr in der Fahrschule.“ → Termin im Kalender eingetragen, Entwurf mitbringen.\nFahrschule Zierke UG (haftungsbeschränkt) · Tribseer Straße 6, 18439 Stralsund\nE-Mail: info@fahrschulezierke.de"
+      },
+      {
+        company: "Mecklenburger Schiff- und Rohrbau (MSR Rostock)",
+        contact: "Claudia Heusinger von Waldegge (Geschäftsführerin)",
+        phone: "0381 45829911",
+        website: "https://www.msr-rostock.de",
+        status: "Entwurf in Arbeit",
+        notes: "Mail-Antwort 30.11.2026 (Sie): „Ja, schicken Sie mir gerne den Entwurf. Dann schauen wir uns das gerne an.“\nMecklenburger Schiff- und Rohrbau UG (haftungsbeschränkt) · Friedrich-Barnewitz-Str. 3, Haus 1, 18119 Rostock\nE-Mail: info@msr-rostock.de · msr-rostock@outlook.de"
+      },
+      {
+        company: "Cleanwaves.Usedom – Premium Fahrzeugaufbereitung",
+        contact: "Kenny Thömke",
+        phone: "",
+        website: "",
+        status: "Entwurf in Arbeit",
+        notes: "Mail-Antwort 30.11.2026 (Sie): „Moin, senden Sie mir gerne mal Ihren Entwurf.“\nFahrzeugaufbereitung auf Usedom. Website/Telefon nicht in der Mail – aus Instantly nachtragen.\nE-Mail: thomkekenny@gmail.com"
+      },
+      {
+        company: "TEBEA.EU",
+        contact: "",
+        phone: "+48 152 0665 7975",
+        website: "https://tebea.eu",
+        status: "Entwurf in Arbeit",
+        notes: "Mail-Antwort (Sie): „Natürlich können Sie uns gerne Ihre Idee vorstellen.“ (kein Name)\nUl. Topolowa 6, 66-460 Białcz, Polen · in der Signatur als „Mobil DE 0048 – 152 066 57 975“ angegeben.\nE-Mail: tebea.info@gmail.com (aus Signatur, teils verdeckt – prüfen)"
+      },
+      {
+        company: "Schoene Freizeit – Surfschule Usedom",
+        notes: "Nachfass 28.11.2026: „Ja ich hatte schon gemailt. Bitte einmal rüber schicken.“ → Entwurf zeitnah schicken!"
+      }
+    ]
+  },
+  {
     id: "2026-11-27-jan-boehnke-fotografie",
     leads: [
       {

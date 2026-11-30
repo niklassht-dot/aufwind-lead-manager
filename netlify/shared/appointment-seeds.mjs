@@ -6,6 +6,22 @@
 
 export const APPOINTMENT_SEEDS = [
   {
+    id: "2026-11-30-zierke",
+    items: [
+      {
+        date: "2026-12-11",
+        time: "15:45",
+        duration: 60,
+        type: "Persönliches Gespräch",
+        status: "bestätigt",
+        leadName: "Fahrschule Zierke",
+        title: "Persönliches Gespräch Fahrschule Zierke",
+        location: "Fahrschule Zierke, Tribseer Straße 6, 18439 Stralsund",
+        notes: "Von Nicole Kuphal-Zierke vorgeschlagen (Mail 30.11.). Entwurf mitbringen."
+      }
+    ]
+  },
+  {
     id: "2026-11-13-gespraeche-bmb-gumpfer",
     items: [
       {
