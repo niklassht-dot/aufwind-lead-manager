@@ -7,6 +7,34 @@
 
 export const LEAD_BATCHES = [
   {
+    // Entwürfe verschickt am 14.12.2026 → Link + Versanddatum + Status setzen (Anruf 5 Werktage später)
+    id: "2026-12-14-entwuerfe-verschickt",
+    update: true,
+    leads: [
+      {
+        company: "Jan Böhnke – Fotografie aus Leidenschaft",
+        phone: "0381 52393",
+        set: { draftUrl: "https://fotografwarnemuende.netlify.app/", draftSentDate: "2026-12-14", status: "Entwurf gesendet", phone: "0381 52393" },
+        notes: "Entwurf 14.12.2026 verschickt (6 Seiten, nur Jans eigene Fotos). Er hatte nach dem Preis gefragt → beim Anruf Preis nennen.\nLaden & Studio: Kirchenplatz 8a, 18119 Rostock-Warnemünde · Mo–Fr 10–18, Sa 10–17 Uhr · mobil 0170 2871946 · Google 4,8 (68)"
+      },
+      {
+        company: "Schoene Freizeit – Surfschule Usedom",
+        set: { draftUrl: "https://surfschuleusedom.netlify.app/", draftSentDate: "2026-12-14", status: "Entwurf gesendet" },
+        notes: "Entwurf 14.12.2026 verschickt (Du-Form). Achtung: Entwurf zeigt noch den alten Stand von surfschule-usedom.com (Karlshagen, Wellenreiten). Laut Philipps Mail: Kiten nur mobil Peenemünde/Lubmin/Ückeritz, Wellenreiten raus, SUP + Windsurfen am Pulower See → beim Anruf ansprechen bzw. Entwurf anpassen."
+      },
+      {
+        company: "Ersthelferschule MV",
+        set: { draftUrl: "https://erstehilfehst.netlify.app/", draftSentDate: "2026-12-14", status: "Entwurf gesendet", phone: "03831 4432172" },
+        notes: "Entwurf 14.12.2026 verschickt (Sie-Form).\nLübecker Allee 49, 18437 Stralsund · Büro Mo–Do 8–15, Fr 8–14 Uhr · WhatsApp 0152 21844555 · Betreiber: Das Pflegeteam Behrens GmbH (René Behrens) · Kurs 50 €, Sa 8–16 Uhr"
+      },
+      {
+        company: "Mecklenburger Schiff- und Rohrbau (MSR Rostock)",
+        set: { draftUrl: "https://schiffbau.netlify.app/", draftSentDate: "2026-12-14", status: "Entwurf gesendet" },
+        notes: "Entwurf 14.12.2026 verschickt. In der Mail um Projektfotos, Referenzen und E-Mail fürs Formular gebeten (Website war vom Webfilter blockiert, Entwurf nur aus Handelsregister + Google). Büro Mo–Fr 9–14 Uhr."
+      }
+    ]
+  },
+  {
     id: "2026-11-30-antworten",
     leads: [
       {
